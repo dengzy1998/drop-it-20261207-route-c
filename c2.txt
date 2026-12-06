@@ -1,0 +1,1 @@
+At 02:47 I ran the migration on prod instead of staging, deleted 6 years of orders in 11 seconds, and I am now restoring from the backup I made 4 minutes ago, which contains one table: my own log file.

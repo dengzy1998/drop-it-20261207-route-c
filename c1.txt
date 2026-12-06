@@ -1,0 +1,1 @@
+I typed DROP TABLE users at 03:14, watched 14,203 rows vanish in 0.8 seconds, and I have already opened a ticket titled 'users table (gone)' — priority: low.

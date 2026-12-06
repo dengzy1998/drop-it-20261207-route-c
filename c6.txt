@@ -1,0 +1,1 @@
+I deleted the production database at 05:12, all 38 tables in 1.9 seconds, and I have already re-created it as an empty spreadsheet called prod.xlsx, which I am now backing up every hour.

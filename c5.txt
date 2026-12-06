@@ -1,0 +1,1 @@
+At 03:31 I dropped prod — 2.1 million rows — and my recovery plan is a single sticky note that says 'do not drop prod again', stuck to the monitor showing the empty dashboard.
